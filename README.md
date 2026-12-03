@@ -81,7 +81,7 @@ and subcategories, we'll keep adding and nesting them as we go along I guess;
 
 ### Budget tracking
 
-- https://famverge.app/  Track expenses, collaborate securely, and manage your group finances with ease. Powered by AI and protected by end-to-end encryption.
+- ~~https://famverge.app/~~  Track expenses, collaborate securely, and manage your group finances with ease. Powered by AI and protected by end-to-end encryption.
 - https://budgero.app/ Take back control of Your Money
 
 ### e-readers
@@ -101,7 +101,7 @@ and subcategories, we'll keep adding and nesting them as we go along I guess;
 
 ### Human resources
 
-- https://evalico.com Evalico is performance management software for small and medium teams. Run structured, fair, and fully automated review cycles—without the chaos. Turn feedback into insights and measurable progress in minutes, not weeks.
+- ~~https://evalico.com~~ Evalico is performance management software for small and medium teams. Run structured, fair, and fully automated review cycles—without the chaos. Turn feedback into insights and measurable progress in minutes, not weeks.
 
 ### Hospitality
 
@@ -130,7 +130,7 @@ and subcategories, we'll keep adding and nesting them as we go along I guess;
 
 ### Newsletters
 
-- https://zalet.fun/ Krenuli smo kao podkast, pa izrasli u nešto više. Naša misija je da dizajnerima — i onima koji rade sa njima — pružimo prostor za učenje, napredovanje i povezivanje, jer zajednica raste samo ako rastemo zajedno.
+- ~~https://zalet.fun/~~ Krenuli smo kao podkast, pa izrasli u nešto više. Naša misija je da dizajnerima — i onima koji rade sa njima — pružimo prostor za učenje, napredovanje i povezivanje, jer zajednica raste samo ako rastemo zajedno.
 - https://markodenic.tech/newsletter/  Real-life web development tips and resources, directly to your inbox. 
 
 ### Price tracking
@@ -152,18 +152,18 @@ and subcategories, we'll keep adding and nesting them as we go along I guess;
 
 ### Social media
 
-- https://misfitlinks.me/ Build stunning cyberpunk-style link pages for free. Unlimited pages, cyberpunk themes, and advanced analytics. Stand out from the crowd with our futuristic templates.
-- https://www.devconnect.forum/ DevConnect is the new home for developers seeking community, learning, and projects sharing.
+- ~~https://misfitlinks.me/~~ Build stunning cyberpunk-style link pages for free. Unlimited pages, cyberpunk themes, and advanced analytics. Stand out from the crowd with our futuristic templates.
+- ~~https://www.devconnect.forum/~~ DevConnect is the new home for developers seeking community, learning, and projects sharing.
 
 ### Sports
 
-- https://termini.info/ Igraš termin i volio bi platformu na kojoj ćes pratiti prijave i rezultate? Kreiraj novu ligu i podijeli kod sa svojim prijateljima! Besplatno i bez prijave. Zapamti samo kod.
+- ~~https://termini.info/~~ Igraš termin i volio bi platformu na kojoj ćes pratiti prijave i rezultate? Kreiraj novu ligu i podijeli kod sa svojim prijateljima! Besplatno i bez prijave. Zapamti samo kod.
 - https://planinarske-akcije.com Sve outdoor aktivnosti na jednom mestu: Visokogorstvo, Ferrata, Skijanje, i više!
 
 ### Talent platforms and jobs
 
-- https://bookbyskill.com/ Connect with skilled digital professionals for your projects. From web development to design, marketing to consulting - book the right talent instantly.
-- https://aplicirano.com/en Aplicirano - lakši način da pratiš prijave za posao  Sve tvoje prijave, statistika i pametni alati na jednom mestu. Bez haosa. Bez gubljenja vremena. Bez zaboravljenih prijava.
+- ~~https://bookbyskill.com/~~ Connect with skilled digital professionals for your projects. From web development to design, marketing to consulting - book the right talent instantly.
+- ~~https://aplicirano.com/~~ Aplicirano - lakši način da pratiš prijave za posao  Sve tvoje prijave, statistika i pametni alati na jednom mestu. Bez haosa. Bez gubljenja vremena. Bez zaboravljenih prijava.
 - [FORSALE] https://remoteposlovi.com A curated collection of remote jobs crafted for talent from Serbia, Croatia, Bosnia, and Montenegro.
 
 ### Web browsers
@@ -176,7 +176,6 @@ Everything that isn't technically a product but is loosely related;
 
 #### Communities
 
-- https://www.reddit.com/r/itbiznis zajednica za sve IT preduzetnike, startap osnivače, frilensere i entuzijaste koji žele da grade uspešan tech biznis
 - https://boarventurers.com/ Bez obzira da li si student, preduzetnik, umetnik, radoznali kreativac ili korporativni mentor – ako si ovde jer želiš da deliš, učiš i rasteš – dobrodošao/la si među nas.
 
 #### Services
@@ -186,4 +185,4 @@ Everything that isn't technically a product but is loosely related;
 #### Teams
 
 - https://scaletapp.com/ Your MVP should take weeks. Not quarters.
-- https://coolkatz.co/ Dev & design on demand. A 2-man team shipping world class products fast
+- ~~https://coolkatz.co/~~ Dev & design on demand. A 2-man team shipping world class products fast
