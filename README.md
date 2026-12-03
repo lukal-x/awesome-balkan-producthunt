@@ -15,6 +15,7 @@
   - [Ad platforms](#ad-platforms)
   - [Aggregators](#aggregators)
   - [Auctions](#auctions)
+  - [Banking](#banking)
   - [Books](#books)
   - [Budget tracking](#budget-tracking)
   - [e-readers](#e-readers)
@@ -74,6 +75,10 @@ and subcategories, we'll keep adding and nesting them as we go along I guess;
 ### Auctions
 
 - https://autoaukcije.com/ Budući Klasici Aukcije ti pružaju priliku da automobil ponudiš ozbiljnim kupcima ili da kupiš automobil koji je Borko lično proverio.
+
+### Banking
+
+- https://ipsme.rs/ - IPS QR generator i čitač koji radi direktno u browseru.
 
 ### Books
 
