@@ -186,6 +186,7 @@ Everything that isn't technically a product but is loosely related;
 #### Services
 
 - https://sprawsm.com/ In-House design teams are a distraction to your core competencies, design AI is a carrot on a stick, and creative agencies are operationally stuck in the 90s. Design becomes a business asset only when you find a partner who can make it work for you.
+- https://egor.digital/ Portfolio of Egor Galiy, a design engineer in Belgrade who designs and builds interactive websites with Three.js and WebGL.
 
 #### Teams
 
